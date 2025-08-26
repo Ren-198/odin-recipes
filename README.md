@@ -1,0 +1,1 @@
+This project will be a basic recipe website that consists of a mian index page with a few recipes. This project will demonstrate my HTML knowledge.
